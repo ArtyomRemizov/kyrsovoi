@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>remizov_prac</RootNamespace>
+    <AssemblyName>remizov_prac</AssemblyName>
+    <ApplicationIcon>Logo.ico</ApplicationIcon>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="9.7.0" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <EmbeddedResource Include="Schema.sql" LogicalName="remizov_prac.Schema.sql" />
+    <Compile Include="Backup.cs;Connection.cs;Database.cs;Desk.cs;Editors.cs;Files.cs;Login.cs;Program.cs;RecordsPage.cs;Store.cs;Ui.cs;Properties\AssemblyInfo.cs" />
+    <None Include="App.config;Logo.ico;Form*.cs;Form*.resx" />
+  </ItemGroup>
+</Project>
+
